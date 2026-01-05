@@ -1,0 +1,1 @@
+export const PHOTO_URL = `https://picsum.photos/v2/list`;
